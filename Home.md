@@ -1,6 +1,6 @@
-#Swiftでのポインタの取り扱い方
+# Swiftでのポインタの取り扱い方
 
-##UnsafePointer/UnsafeMutablePointer
+## UnsafePointer/UnsafeMutablePointer
 Swiftでポインタを表現する場合、UnsafePointerを使用する。
 UnsafePointer<Int>はC言語でいうとconst Int*と同じ意味。
 また、ポインタの値を変更したい場合、UnsafeMutablePointerを使用する。
